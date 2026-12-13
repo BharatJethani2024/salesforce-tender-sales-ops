@@ -1,11 +1,9 @@
 Tender Stage,Tenders
-Closed - Lost,300
 Pre-bid Queries,101
-Closed - Paid,96
 Bid Preparation,45
-Closed - Disqualified,42
-Delivered - Payment Due,40
-Commercial Opening / RA,27
 Technical Evaluation,27
-LoA / PO Received,15
+Commercial Opening / RA,27
 L1 - Awaiting LoA,1
+LoA / PO Received,15
+Delivered - Payment Due,40
+Total live tenders,256
