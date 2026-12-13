@@ -41,7 +41,7 @@ Built by Bharat Jethani in a Salesforce Developer Edition org. **All deals, pric
 | Renewals due in 90 days | ₹15.7 Cr across 23 licences |
 | Tender funnel | 256 live tenders. 101 are still at the pre-bid stage |
 | Why we get disqualified | 42 bids: past order proof missing, spec mismatch, Make in India declaration, MAF missing, turnover |
-| Near misses vs L1 | 88 qualified bids lost within 5% of L1, worth about ₹50 Cr |
+| Near misses vs L1 | 89 qualified bids lost within 5% of L1, worth about ₹50 Cr |
 | Pipeline by funding source | Shows how much depends on scheme money (police modernisation, I4C, CCPWC / Nirbhaya) that must be used before 31 March |
 | Bids at risk (table) | The actual bids, so someone can act today |
 
