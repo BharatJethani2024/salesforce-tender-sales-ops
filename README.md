@@ -118,5 +118,3 @@ The same design works in Zoho CRM or any CRM with custom objects and reports.
 | `reports/` | 14 sample reports behind the dashboards, as CSV tables (forecast, stale deals, win/loss, bids at risk, near misses, delivered not paid, renewals) |
 | `docs/sales-process-and-dashboards.pdf` | Short deck: the sales process and forecast cadence I ran at IBM MEA, and how these dashboards support it |
 | `docs/build-guide.md` | Step-by-step build guide: stages, fields, formulas, imports, reports, dashboards |
-
-Related: [Sales Ops Command Center](https://github.com/BharatJethani2024/sales-ops-command-center), the same reporting pack built in Python, SQL and Excel.
