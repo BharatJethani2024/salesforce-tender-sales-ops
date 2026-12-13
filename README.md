@@ -2,7 +2,7 @@
 
 > **Start here**
 >
-> 1. **[Sales process and dashboards deck (PDF, 13 slides)](docs/sales-process-and-dashboards.pdf)**: how I ran the forecast cadence at IBM Middle East & Africa, and how these dashboards support it. Opens in your browser.
+> 1. **[Sales process and dashboards deck (PDF, 14 slides)](docs/sales-process-and-dashboards.pdf)**: how I ran the forecast cadence at IBM Middle East & Africa, and how these dashboards support it. Opens in your browser.
 > 2. **[Dashboard 1: Weekly Sales Review](#dashboard-1-sales-ops-weekly-review)** and **[Dashboard 2: Tender and Delivery Review](#dashboard-2-tender-and-delivery-review)**: screenshots from Salesforce, further down this page.
 > 3. **[The 14 reports behind the dashboards](reports/)**: each one opens as a table.
 >
