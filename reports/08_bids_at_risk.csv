@@ -1,0 +1,12 @@
+Tender ID,Opportunity,Portal,Bid Due Date,Days left,MAF Status,EMD Status,Docs Ready
+TND-0228,Account 013 - Digital Forensics,State portal,2026-12-13,0,Received,Submitted,60%
+TND-0728,Account 001 - Digital Forensics,State portal,2026-12-13,0,Received,Submitted,60%
+TND-0304,Account 120 - Digital Forensics,GeM,2026-12-14,1,Not needed,Pending,60%
+TND-0048,Account 005 - Investigation Services,GeM,2026-12-15,2,Not needed,Submitted,75%
+TND-0106,Account 095 - Security & Surveillance Systems,Direct RFP,2026-12-16,3,Requested from OEM,Not required,100%
+TND-0935,Account 123 - Investigation Services,Direct RFP,2026-12-16,3,Not needed,Not required,90%
+TND-0831,Account 015 - Digital Forensics,Direct RFP,2026-12-17,4,Requested from OEM,Not required,60%
+TND-0361,Account 075 - Investigation Services,Direct RFP,2026-12-18,5,Not needed,Not required,75%
+TND-0069,Account 034 - Digital Forensics,GeM,2026-12-20,7,Received,Requested from Finance,100%
+TND-0240,Account 137 - Security & Surveillance Systems,Direct RFP,2026-12-22,9,Received,Not required,90%
+TND-0408,Account 018 - Cybersecurity & Threat Intel,State portal,2026-12-22,9,Received,Submitted,60%
