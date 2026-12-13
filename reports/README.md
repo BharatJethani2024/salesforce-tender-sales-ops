@@ -1,9 +1,9 @@
 # Sample reports
 
-These are the 14 reports behind the two dashboards, as of 13 Dec 2026. Amounts are in INR. All of it is sample data.
+These are the 14 reports behind the two dashboards, as of 13 Dec 2026. Amounts are in ₹ crore (₹1 Cr = ₹10 million). All of it is sample data.
 
-- **CSV files below:** a summary of each report you can read straight in GitHub. The totals match the Salesforce exports.
-- **[salesforce-exports/](salesforce-exports/):** the actual reports exported from Salesforce as Excel files, with the filters and every record.
+- **Tables below:** click any report to see it as a table in your browser. The totals match the Salesforce exports.
+- **[salesforce-exports/](salesforce-exports/):** the actual reports exported from Salesforce as Excel files, with the filters and every record. GitHub can't preview Excel, so click a file and then "View raw" to download it.
 
 ## Weekly Sales Review
 

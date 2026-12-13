@@ -1,8 +1,8 @@
-Segment,Deals,Sum of Amount (INR)
-Defence & Research,7,28270000
-Finance & Tax Agency,3,21150000
-State Police,6,17910000
-Enterprise & Banks,7,16200000
-Forensic Lab (FSL),1,2440000
-Central Agency,1,2170000
-Total,25,88140000
+Segment,Deals,Sum of Amount (₹ Cr)
+Defence & Research,7,2.83
+Finance & Tax Agency,3,2.12
+State Police,6,1.79
+Enterprise & Banks,7,1.62
+Forensic Lab (FSL),1,0.24
+Central Agency,1,0.22
+Total,25,8.81

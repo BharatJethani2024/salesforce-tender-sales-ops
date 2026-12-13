@@ -1,24 +1,24 @@
-Opp ID,Opportunity,Account Manager,Product,Licence End Date,Days left,Amount (INR)
-OPP-1344,Account 104 - Digital Forensics,AM 02,Third-party OEM tool,2026-12-19,6,1630000
-OPP-0648,Account 160 - Digital Forensics,AM 07,Third-party OEM tool,2026-12-26,13,920000
-OPP-0518,Account 132 - Cybersecurity & Threat Intel,AM 03,Third-party OEM tool,2026-12-30,17,6320000
-OPP-0804,Account 106 - Digital Forensics,AM 08,NSiX CaseManager,2027-01-05,23,1470000
-OPP-0012,Account 021 - Cybersecurity & Threat Intel,AM 08,Third-party OEM tool,2027-01-06,24,4070000
-OPP-0138,Account 017 - Digital Forensics,AM 07,Third-party OEM tool,2027-01-12,30,1030000
-OPP-1232,Account 001 - Financial Forensics,AM 06,NSiX Fund Trail,2027-01-12,30,9750000
-OPP-0703,Account 138 - Financial Forensics,AM 07,NSiX Fund Trail,2027-01-24,42,20610000
-OPP-0612,Account 139 - Digital Forensics,AM 05,Third-party OEM tool,2027-01-26,44,1490000
-OPP-1182,Account 053 - Financial Forensics,AM 07,NSiX Fund Trail,2027-01-28,46,3930000
-OPP-0850,Account 048 - Digital Forensics,AM 09,NSiX CaseManager,2027-02-04,53,2690000
-OPP-0476,Account 021 - Financial Forensics,AM 05,NSiX Fund Trail,2027-02-14,63,4880000
-OPP-0827,Account 127 - Financial Forensics,AM 07,NSiX Fund Trail,2027-02-16,65,7990000
-OPP-1238,Account 144 - Digital Forensics,AM 02,NSiX CryptoScan,2027-02-19,68,2460000
-OPP-0195,Account 024 - Financial Forensics,AM 10,NSiX Fund Trail,2027-02-21,70,50950000
-OPP-0613,Account 047 - Digital Forensics,AM 01,NSiX CryptoScan,2027-02-21,70,2640000
-OPP-0387,Account 169 - Digital Forensics,AM 01,Third-party OEM tool,2027-02-23,72,8380000
-OPP-0603,Account 122 - Digital Forensics,AM 08,NSiX CryptoScan,2027-02-25,74,14860000
-OPP-1357,Account 128 - Digital Forensics,AM 10,Third-party OEM tool,2027-03-01,78,4070000
-OPP-0546,Account 035 - Cybersecurity & Threat Intel,AM 05,NSiX SpeakInt,2027-03-08,85,4340000
-OPP-0357,Account 101 - Digital Forensics,AM 08,Third-party OEM tool,2027-03-09,86,1310000
-OPP-0522,Account 111 - Cybersecurity & Threat Intel,AM 04,Third-party OEM tool,2027-03-11,88,1700000
-Total,,,,,,157490000
+Opp ID,Opportunity,Account Manager,Product,Licence End Date,Days left,Amount (₹ Cr)
+OPP-1344,Account 104 - Digital Forensics,AM 02,Third-party OEM tool,2026-12-19,6,0.16
+OPP-0648,Account 160 - Digital Forensics,AM 07,Third-party OEM tool,2026-12-26,13,0.09
+OPP-0518,Account 132 - Cybersecurity & Threat Intel,AM 03,Third-party OEM tool,2026-12-30,17,0.63
+OPP-0804,Account 106 - Digital Forensics,AM 08,NSiX CaseManager,2027-01-05,23,0.15
+OPP-0012,Account 021 - Cybersecurity & Threat Intel,AM 08,Third-party OEM tool,2027-01-06,24,0.41
+OPP-0138,Account 017 - Digital Forensics,AM 07,Third-party OEM tool,2027-01-12,30,0.10
+OPP-1232,Account 001 - Financial Forensics,AM 06,NSiX Fund Trail,2027-01-12,30,0.97
+OPP-0703,Account 138 - Financial Forensics,AM 07,NSiX Fund Trail,2027-01-24,42,2.06
+OPP-0612,Account 139 - Digital Forensics,AM 05,Third-party OEM tool,2027-01-26,44,0.15
+OPP-1182,Account 053 - Financial Forensics,AM 07,NSiX Fund Trail,2027-01-28,46,0.39
+OPP-0850,Account 048 - Digital Forensics,AM 09,NSiX CaseManager,2027-02-04,53,0.27
+OPP-0476,Account 021 - Financial Forensics,AM 05,NSiX Fund Trail,2027-02-14,63,0.49
+OPP-0827,Account 127 - Financial Forensics,AM 07,NSiX Fund Trail,2027-02-16,65,0.80
+OPP-1238,Account 144 - Digital Forensics,AM 02,NSiX CryptoScan,2027-02-19,68,0.25
+OPP-0195,Account 024 - Financial Forensics,AM 10,NSiX Fund Trail,2027-02-21,70,5.09
+OPP-0613,Account 047 - Digital Forensics,AM 01,NSiX CryptoScan,2027-02-21,70,0.26
+OPP-0387,Account 169 - Digital Forensics,AM 01,Third-party OEM tool,2027-02-23,72,0.84
+OPP-0603,Account 122 - Digital Forensics,AM 08,NSiX CryptoScan,2027-02-25,74,1.49
+OPP-1357,Account 128 - Digital Forensics,AM 10,Third-party OEM tool,2027-03-01,78,0.41
+OPP-0546,Account 035 - Cybersecurity & Threat Intel,AM 05,NSiX SpeakInt,2027-03-08,85,0.43
+OPP-0357,Account 101 - Digital Forensics,AM 08,Third-party OEM tool,2027-03-09,86,0.13
+OPP-0522,Account 111 - Cybersecurity & Threat Intel,AM 04,Third-party OEM tool,2027-03-11,88,0.17
+Total,,,,,,15.75
