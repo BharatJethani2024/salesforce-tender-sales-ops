@@ -23,7 +23,7 @@ These are the 14 reports behind the two dashboards, as of 13 Dec 2026. Amounts a
 |---|---|---|
 | [08_bids_at_risk.csv](08_bids_at_risk.csv) | Tenders, Bid At Risk = True | 11 bids to save this week |
 | [09_tender_funnel.csv](09_tender_funnel.csv) | Live tenders grouped by Tender Stage | 256 live tenders, 101 still at pre-bid |
-| [10_why_we_get_disqualified.csv](10_why_we_get_disqualified.csv) | Tech Bid Result = Disqualified, grouped by reason | 42 bids lost on paperwork |
+| [10_why_we_get_disqualified.csv](10_why_we_get_disqualified.csv) | Tech Bid Result = Disqualified, grouped by reason | 42 bids, mostly lost on paperwork |
 | [11_near_misses_vs_l1.csv](11_near_misses_vs_l1.csv) | Result = Lost, Tech Bid = Qualified, Gap vs L1 % ≤ 5, grouped by Portal | 89 bids, ₹50 Cr. Pricing talks with the OEM |
 | [12_delivered_not_paid.csv](12_delivered_not_paid.csv) | Installed, bill submitted or on hold | ₹17 Cr of cash to chase |
 | [13_renewals_due_90_days.csv](13_renewals_due_90_days.csv) | Closed Won, Licence End Date in the next 90 days | ₹15.7 Cr across 22 licences to renew |
