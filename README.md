@@ -29,10 +29,10 @@ Built by Bharat Jethani in a Salesforce Developer Edition org. **All deals, pric
 
 | Chart | What it shows in the sample data |
 |---|---|
-| Won this quarter vs ₹28 Cr target | ₹8.8 Cr won, about 31% of target, in the red |
-| Forecast call this quarter | Closed ₹8.8 Cr, Commit ₹5.3 Cr, Best Case ₹19.9 Cr, Pipeline ₹22.5 Cr |
+| Won this quarter vs ₹280M target | ₹88M won, about 31% of target, in the red |
+| Forecast call this quarter | Closed ₹88M, Commit ₹53M, Best Case ₹199M, Pipeline ₹225M |
 | Stale deals | 197 of 265 open deals need attention (no next step, no update in 30 days, or close date pushed twice) |
-| Pipeline by stage | ₹101 Cr open over the next two quarters, about half of it still at demo stage or earlier |
+| Pipeline by stage | ₹1,013M open over the next two quarters, about half of it still at demo stage or earlier |
 | CRM hygiene by account manager | Shows who has the most stale deals, so the review starts there |
 | Slipping deals | 49 deals pushed two or more times |
 | Win/loss by segment | 34% overall. State Police 41%, Forensic Labs 25% |
@@ -45,11 +45,11 @@ Built by Bharat Jethani in a Salesforce Developer Edition org. **All deals, pric
 | Chart | What it shows in the sample data |
 |---|---|
 | Bids at risk | 11 bids due in the next 10 days with the OEM letter (MAF), EMD or documents still pending |
-| Delivered, not paid | ₹17.3 Cr across 40 orders, 12 of them on hold because of a query |
-| Renewals due in 90 days | ₹15.7 Cr across 22 licences |
+| Delivered, not paid | ₹173M across 40 orders, 12 of them on hold because of a query |
+| Renewals due in 90 days | ₹157M across 22 licences |
 | Tender funnel | 256 live tenders. 101 are still at the pre-bid stage |
 | Why we get disqualified | 42 bids: past order proof missing, spec mismatch, Make in India declaration, MAF missing, turnover |
-| Near misses vs L1 | 89 qualified bids lost within 5% of L1, worth about ₹50 Cr |
+| Near misses vs L1 | 89 qualified bids lost within 5% of L1, worth about ₹504M |
 | Pipeline by funding source | Shows how much depends on scheme money (police modernisation, I4C, CCPWC / Nirbhaya) that must be used before 31 March |
 | Bids at risk (table) | The actual bids, so someone can act today |
 
