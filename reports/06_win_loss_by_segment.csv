@@ -1,8 +1,8 @@
-Segment,Won,Lost,Win rate (count),Won amount (₹ Cr),Lost amount (₹ Cr)
-State Police,55,80,41%,26.25,51.51
-Enterprise & Banks,50,97,34%,21.36,40.04
-Forensic Lab (FSL),30,89,25%,12.32,45.81
-Defence & Research,51,78,40%,20.96,32.68
-Finance & Tax Agency,23,56,29%,14.25,22.95
-Central Agency,14,26,35%,13.00,14.55
-Total,223,426,34%,108.12,207.55
+Segment,Won,Lost,Win rate (count),Won amount (₹ M),Lost amount (₹ M)
+State Police,55,80,41%,262.5,515.1
+Enterprise & Banks,50,97,34%,213.6,400.4
+Forensic Lab (FSL),30,89,25%,123.2,458.2
+Defence & Research,51,78,40%,209.6,326.8
+Finance & Tax Agency,23,56,29%,142.5,229.5
+Central Agency,14,26,35%,130.0,145.5
+Total,223,426,34%,1081.2,2075.5

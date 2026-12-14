@@ -1,42 +1,42 @@
-Tender ID,Opportunity,Installation Status,Payment Status,Amount (₹ Cr)
-TND-0791,Account 079 - Financial Forensics,Installed & accepted,On hold - query,1.85
-TND-0653,Account 114 - Financial Forensics,Installed & accepted,On hold - query,1.28
-TND-0137,Account 114 - Investigation Services,Installed & accepted,On hold - query,1.15
-TND-0630,Account 099 - Financial Forensics,Installed & accepted,On hold - query,0.90
-TND-0581,Account 007 - Digital Forensics,Installed & accepted,Bill submitted,0.68
-TND-0421,Account 167 - Financial Forensics,Installed & accepted,Bill submitted,0.61
-TND-0129,Account 174 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,0.61
-TND-0518,Account 032 - Security & Surveillance Systems,Installed - acceptance pending,Bill submitted,0.59
-TND-0407,Account 074 - Security & Surveillance Systems,Installed & accepted,Bill submitted,0.56
-TND-0436,Account 035 - Cybersecurity & Threat Intel,Installed - acceptance pending,Bill submitted,0.54
-TND-0223,Account 077 - Digital Forensics,Installed & accepted,Bill submitted,0.53
-TND-0044,Account 126 - Financial Forensics,Installed & accepted,Bill submitted,0.53
-TND-1004,Account 085 - Financial Forensics,Installed - acceptance pending,On hold - query,0.51
-TND-0846,Account 021 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,0.51
-TND-0166,Account 081 - Security & Surveillance Systems,Installed & accepted,Bill submitted,0.46
-TND-1007,Account 109 - Security & Surveillance Systems,Installed & accepted,On hold - query,0.40
-TND-0332,Account 072 - Financial Forensics,Installed & accepted,On hold - query,0.40
-TND-1009,Account 033 - Security & Surveillance Systems,Installed & accepted,Bill submitted,0.38
-TND-0131,Account 151 - Security & Surveillance Systems,Installed & accepted,Bill submitted,0.37
-TND-0151,Account 176 - Investigation Services,Installed & accepted,Bill submitted,0.36
-TND-0179,Account 169 - Security & Surveillance Systems,Installed & accepted,On hold - query,0.35
-TND-0287,Account 084 - Financial Forensics,Installed & accepted,Bill submitted,0.34
-TND-0354,Account 077 - Cybersecurity & Threat Intel,Installed - acceptance pending,Bill submitted,0.34
-TND-0832,Account 147 - Cybersecurity & Threat Intel,Installed & accepted,On hold - query,0.33
-TND-0765,Account 076 - Digital Forensics,Installed - acceptance pending,Bill submitted,0.32
-TND-0549,Account 130 - Financial Forensics,Installed - acceptance pending,Bill submitted,0.29
-TND-0635,Account 180 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,0.26
-TND-0610,Account 021 - Digital Forensics,Installed & accepted,Bill submitted,0.22
-TND-0342,Account 037 - Investigation Services,Installed - acceptance pending,Bill submitted,0.21
-TND-0645,Account 158 - Investigation Services,Installed & accepted,Bill submitted,0.20
-TND-0434,Account 095 - Security & Surveillance Systems,Installed & accepted,On hold - query,0.18
-TND-0515,Account 028 - Digital Forensics,Installed & accepted,Bill submitted,0.17
-TND-0201,Account 082 - Digital Forensics,Installed & accepted,Bill submitted,0.16
-TND-0472,Account 139 - Digital Forensics,Installed & accepted,On hold - query,0.15
-TND-0303,Account 169 - Investigation Services,Installed & accepted,Bill submitted,0.14
-TND-0278,Account 054 - Financial Forensics,Installed & accepted,Bill submitted,0.14
-TND-0376,Account 157 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,0.10
-TND-0612,Account 032 - Investigation Services,Installed & accepted,Bill submitted,0.07
-TND-0880,Account 025 - Investigation Services,Installed & accepted,On hold - query,0.06
-TND-0338,Account 088 - Digital Forensics,Installed & accepted,Bill submitted,0.05
-Total,,,,17.30
+Tender ID,Opportunity,Installation Status,Payment Status,Amount (₹ M)
+TND-0791,Account 079 - Financial Forensics,Installed & accepted,On hold - query,18.5
+TND-0653,Account 114 - Financial Forensics,Installed & accepted,On hold - query,12.8
+TND-0137,Account 114 - Investigation Services,Installed & accepted,On hold - query,11.5
+TND-0630,Account 099 - Financial Forensics,Installed & accepted,On hold - query,9.0
+TND-0581,Account 007 - Digital Forensics,Installed & accepted,Bill submitted,6.8
+TND-0421,Account 167 - Financial Forensics,Installed & accepted,Bill submitted,6.1
+TND-0129,Account 174 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,6.1
+TND-0518,Account 032 - Security & Surveillance Systems,Installed - acceptance pending,Bill submitted,5.9
+TND-0407,Account 074 - Security & Surveillance Systems,Installed & accepted,Bill submitted,5.6
+TND-0436,Account 035 - Cybersecurity & Threat Intel,Installed - acceptance pending,Bill submitted,5.4
+TND-0223,Account 077 - Digital Forensics,Installed & accepted,Bill submitted,5.3
+TND-0044,Account 126 - Financial Forensics,Installed & accepted,Bill submitted,5.3
+TND-1004,Account 085 - Financial Forensics,Installed - acceptance pending,On hold - query,5.1
+TND-0846,Account 021 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,5.1
+TND-0166,Account 081 - Security & Surveillance Systems,Installed & accepted,Bill submitted,4.6
+TND-1007,Account 109 - Security & Surveillance Systems,Installed & accepted,On hold - query,4.0
+TND-0332,Account 072 - Financial Forensics,Installed & accepted,On hold - query,4.0
+TND-1009,Account 033 - Security & Surveillance Systems,Installed & accepted,Bill submitted,3.8
+TND-0131,Account 151 - Security & Surveillance Systems,Installed & accepted,Bill submitted,3.7
+TND-0151,Account 176 - Investigation Services,Installed & accepted,Bill submitted,3.6
+TND-0179,Account 169 - Security & Surveillance Systems,Installed & accepted,On hold - query,3.5
+TND-0287,Account 084 - Financial Forensics,Installed & accepted,Bill submitted,3.4
+TND-0354,Account 077 - Cybersecurity & Threat Intel,Installed - acceptance pending,Bill submitted,3.4
+TND-0832,Account 147 - Cybersecurity & Threat Intel,Installed & accepted,On hold - query,3.3
+TND-0765,Account 076 - Digital Forensics,Installed - acceptance pending,Bill submitted,3.2
+TND-0549,Account 130 - Financial Forensics,Installed - acceptance pending,Bill submitted,2.9
+TND-0635,Account 180 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,2.6
+TND-0610,Account 021 - Digital Forensics,Installed & accepted,Bill submitted,2.2
+TND-0342,Account 037 - Investigation Services,Installed - acceptance pending,Bill submitted,2.1
+TND-0645,Account 158 - Investigation Services,Installed & accepted,Bill submitted,2.0
+TND-0434,Account 095 - Security & Surveillance Systems,Installed & accepted,On hold - query,1.9
+TND-0515,Account 028 - Digital Forensics,Installed & accepted,Bill submitted,1.7
+TND-0201,Account 082 - Digital Forensics,Installed & accepted,Bill submitted,1.6
+TND-0472,Account 139 - Digital Forensics,Installed & accepted,On hold - query,1.5
+TND-0303,Account 169 - Investigation Services,Installed & accepted,Bill submitted,1.4
+TND-0278,Account 054 - Financial Forensics,Installed & accepted,Bill submitted,1.4
+TND-0376,Account 157 - Cybersecurity & Threat Intel,Installed & accepted,Bill submitted,1.0
+TND-0612,Account 032 - Investigation Services,Installed & accepted,Bill submitted,0.7
+TND-0880,Account 025 - Investigation Services,Installed & accepted,On hold - query,0.6
+TND-0338,Account 088 - Digital Forensics,Installed & accepted,Bill submitted,0.5
+Total,,,,173.0
